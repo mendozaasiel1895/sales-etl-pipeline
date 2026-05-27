@@ -1,0 +1,16 @@
+﻿order_id,customer,product,amount,status,order_date
+1,Ana Reyes,Mouse,500,completed,01/01/2025
+2,John Cruz,Keyboard,,completed,02/01/2025
+3,Maria Santos,Monitor,1200,pending,03/01/2025
+4,Ana Reyes,Headset,300,completed,04/01/2025
+5,Mark Lee,Laptop,,cancelled,05/01/2025
+6,Jane Lim,Mouse,1500,completed,06/01/2025
+7,John Cruz,Monitor,700,completed,07/01/2025
+8,Maria Santos,Keyboard,,completed,08/01/2025
+9,Ana Reyes,Mouse,250,pending,09/01/2025
+10,Carl Gomez,Headset,980,completed,10/01/2025
+11,John Cruz,Laptop,400,cancelled,11/01/2025
+12,Jane Lim,Mouse,,completed,12/01/2025
+13,Mark Lee,Keyboard,850,completed,13/01/2025
+14,Carl Gomez,Monitor,120,pending,14/01/2025
+15,Maria Santos,Headset,640,completed,15/01/2025

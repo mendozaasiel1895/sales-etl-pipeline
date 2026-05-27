@@ -1,0 +1,17 @@
+--NULL VALUES CHECKING
+SELECT *
+FROM raw_sales
+WHERE customer IS NULL
+   OR amount IS NULL
+   OR status IS NULL;
+
+--DUPLICATED VALUES CHECKING   
+SELECT order_id, COUNT(*)
+FROM raw_sales
+GROUP BY order_id
+HAVING COUNT(*) > 1;
+
+--INVALID VALUES CHECKING
+SELECT *
+FROM raw_sales
+WHERE amount < 0;
